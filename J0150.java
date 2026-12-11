@@ -1,11 +1,17 @@
 public class J0150 {
 
-    static int divide(int a, int b) { return a / b; }
+    static int divide(int a, int b) {
+        return a / b;
+    }
+
+    static String getNull() {
+        return null;
+    }
 
     static String test1() {
         try {
             System.out.println("A");
-            int x = divide(10, 0);
+            divide(10, 0);
             System.out.println("B");
             return "try";
         } catch (ArithmeticException e) {
@@ -26,7 +32,7 @@ public class J0150 {
 
     static void test3() {
         try {
-            String s = null;
+            String s = getNull();
             System.out.println(s.length());
         } catch (ArithmeticException e) {
             System.out.println("Arith");
@@ -42,26 +48,28 @@ public class J0150 {
     }
 
     public static void main(String[] args) {
-        System.out.println(test1());                       // P1 A it is first so it prints then exception happend
-        //  C there is arithmataic exception so it throw error and C prints D finally is print if there is any 
-        //  error or exception and catch in the last
-        System.out.println(test2());                       // P2 F 1
-        test3();                                           // P3 NPE
+        System.out.println(test1());
+        System.out.println(test2());
+        test3();
 
         try {
             int[] arr = new int[3];
-            arr[3] = 5;
+            arr[arr.length] = 5;
         } catch (ArrayIndexOutOfBoundsException e) {
-            System.out.println(e.getMessage());           // P4 done3 Index 3 out of bounds for length 3
+            System.out.println(e.getMessage());
         }
 
         try {
-            Integer.parseInt("abc");
+            System.out.println(Integer.parseInt("abc"));
         } catch (NumberFormatException e) {
-            System.out.println(e.getMessage());           // P5 For input string: "abc"
+            System.out.println(e.getMessage());
         }
 
-        // test4();                                        // P6: unreported exception; must be caught or declared to throw
+        try {
+            test4();
+        } catch (Exception e) {
+            System.out.println(e.getMessage());
+        }
     }
 }
 //Output :
@@ -75,3 +83,4 @@ public class J0150 {
 // done3
 // Index 3 out of bounds for length 3
 // For input string: "abc"
+// checked
