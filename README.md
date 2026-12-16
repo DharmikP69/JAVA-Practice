@@ -138,3 +138,19 @@ Java practice programs, one file per problem.
 | J0132 | Demonstrate String Pool and StringBuilder | String immutability + StringBuilder |
 | J0133 | 14. Longest Common Prefix | Sorting + string comparison |
 | J0134 | 58. Length of Last Word | Reverse traversal + string processing |
+| J0135 | Demonstrate Interfaces, Abstract Classes and Polymorphism | Interface + Abstract Class + Inheritance + Runtime Polymorphism |
+| J0136 | Demonstrate Payment Processing Using Interfaces | Interface + Abstraction + Runtime Polymorphism |
+| J0137 | StringBuilder and String Operations | StringBuilder + String Methods + ASCII Values |
+| J0138 | 242. Valid Anagram | Character Frequency Counting + Array |
+| J0139 | 387. First Unique Character in a String | HashMap + Frequency Counting |
+| J0140 | 151. Reverse Words in a String | String Manipulation + StringBuilder + Reverse Traversal |
+
+
+
+
+
+<!-- -> To delete .class files run this in powershell -->
+<!-- $folder = "C:\Users\DHARMIK\OneDrive\Desktop\CODE\JAVA\Java-program"
+
+Get-ChildItem -Path $folder -Filter "*.class" -Recurse -File |
+    Remove-Item -Force -->
