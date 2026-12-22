@@ -144,6 +144,44 @@ Java practice programs, one file per problem.
 | J0138 | 242. Valid Anagram | Character Frequency Counting + Array |
 | J0139 | 387. First Unique Character in a String | HashMap + Frequency Counting |
 | J0140 | 151. Reverse Words in a String | String Manipulation + StringBuilder + Reverse Traversal |
+| J0141 | Demonstrate Abstract Classes, Interfaces and Type Casting | Abstraction + Interface + Runtime Polymorphism + instanceof + Downcasting |
+| J0142 | 205. Isomorphic Strings | HashMap + Character Mapping + One-to-One Mapping |
+| J0143 | 290. Word Pattern | HashMap + HashSet + Character-to-Word Mapping |
+| J0144 | 392. Is Subsequence | Two Pointers + String Traversal |
+| J0145 | Demonstrate Inheritance, Method Overriding and Type Casting | Inheritance + Runtime Polymorphism + Method Hiding + Method Overloading + Upcasting + Downcasting |
+| J0146 | 28. Find the Index of the First Occurrence in a String | String Matching + Brute Force + Nested Loops |
+| J0147 | 647. Palindromic Substrings | Expand Around Center + Two Pointers + Palindrome Checking |
+| J0148 | Demonstrate Default and Static Methods in Interfaces | Interface + Default Methods + Static Methods + Method Overriding |
+| J0149 | Demonstrate equals(), hashCode() and toString() Methods | Object Class + Method Overriding + HashSet + Object Equality + Hashing |
+| J0150 | Demonstrate Exception Handling in Java | try-catch-finally + Checked Exceptions + Unchecked Exceptions + Exception Propagation |
+| J0151 | Custom Exceptions in Java | Custom Checked and Unchecked Exceptions + throw + throws + Exception Handling |
+| J0152 | Basic Recursion Problems | Recursion + Base Case + Recursive Calls + Call Stack + Backtracking Order |
+| J0153 | Recursion Practice: Fibonacci, Power and Digit Sum | Recursion + Fibonacci + Mathematical Recursion + Recursive Call Counting |
+| J0154 | Fibonacci and Climbing Stairs Using Memoization | Dynamic Programming + Memoization + Top-Down Approach + Overlapping Subproblems |
+| J0155 | Linear and Binary Search | Linear Search + Iterative Binary Search + Recursive Binary Search + Divide and Conquer |
+| File ID | Title | Main Idea / Concepts / Pattern |
+|---|---|---|
+| J0156 | Demonstrate Dependency Injection Using Interfaces | Interface + Composition + HAS-A Relationship + Constructor Injection + Runtime Polymorphism |
+| J0157 | Bubble Sort | Adjacent Swapping + Optimized Bubble Sort + Early Termination + Comparison Counting |
+| J0158 | Selection Sort | Minimum Element Selection + In-Place Sorting + Comparison and Swap Counting |
+| J0159 | Insertion Sort | In-Place Sorting + Shifting Elements + Inversion Counting + Stable Sorting |
+| J0160 | Merge Sort | Divide and Conquer + Recursion + Merging Sorted Arrays + Stable Sorting |
+| J0161 | Quick Sort | Divide and Conquer + Recursion + Lomuto Partition Scheme + Last Element Pivot |
+| J0162 | Demonstrate Dependency Injection Using Interfaces for Order Notifications | Interface + Abstraction + Composition + Constructor Injection + Loose Coupling |
+| J0163 | Demonstrate Comparable and Comparator Interfaces | Comparable + Comparator + Natural Ordering + Custom Sorting + TreeSet |
+| J0164 | 35. Search Insert Position | Binary Search + Lower Bound + Insertion Index |
+| J0165 | 34. Find First and Last Position of Element in Sorted Array | Binary Search + Boundary Search + First and Last Occurrence |
+| J0166 | 33. Search in Rotated Sorted Array | Modified Binary Search + Sorted Half Identification + Search Space Reduction |
+| J0167 | 153. Find Minimum in Rotated Sorted Array | Modified Binary Search + Sorted Half Identification + Minimum Element |
+| J0168 | 162. Find Peak Element | Binary Search + Peak Element Identification + Slope-Based Search |
+| J0169 | 540. Single Element in a Sorted Array | Binary Search + Index Parity + Paired Elements + Unique Element Identification |
+| J0170 | 69. Sqrt(x) | Binary Search + Integer Square Root + Overflow Prevention + Search Space Reduction |
+| J0171 | 875. Koko Eating Bananas | Binary Search + Search Space Reduction + Minimum Eating Speed + Feasibility Check |
+| J0172 | 75. Sort Colors | Array Counting + Frequency Counting + In-Place Sorting + Three-Pass Approach |
+| J0173 | 88. Merge Sorted Array | Two Pointers + Reverse Traversal + In-Place Merging + Sorted Array |
+| J0174 | Merge Sort | Divide and Conquer + Recursion + Array Partitioning + Merging |
+| J0175 | Quick Sort | Divide and Conquer + Recursion + Pivot Selection + Partitioning + In-Place Sorting |
+| J0176 | 74. Search a 2D Matrix | Binary Search + 2D to 1D Index Mapping + Matrix Searching + Search Space Reduction |
 
 
 

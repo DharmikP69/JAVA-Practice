@@ -225,6 +225,7 @@ public class J0035 {
         }
     }
 
+    @SuppressWarnings("ConvertToTryWithResources")
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
@@ -249,46 +250,36 @@ public class J0035 {
 
             switch (choice) {
 
-                case 1:
+                case 1 -> {
                     value = getValidInteger(sc, "Enter Value: ");
                     list.insertAtBeginning(value);
-                    break;
+                }
 
-                case 2:
+                case 2 -> {
                     value = getValidInteger(sc, "Enter Value: ");
                     list.insertAtEnd(value);
-                    break;
+                }
 
-                case 3:
+                case 3 -> {
                     value = getValidInteger(sc, "Enter Value: ");
                     pos = getValidInteger(sc, "Enter Position: ");
                     list.insertAtPosition(value, pos);
-                    break;
+                }
 
-                case 4:
-                    list.deleteAtBeginning();
-                    break;
+                case 4 -> list.deleteAtBeginning();
 
-                case 5:
-                    list.deleteAtEnd();
-                    break;
+                case 5 -> list.deleteAtEnd();
 
-                case 6:
+                case 6 -> {
                     pos = getValidInteger(sc, "Enter Position: ");
                     list.deleteAtPosition(pos);
-                    break;
+                }
 
-                case 7:
-                    list.display();
-                    break;
+                case 7 -> list.display();
 
-                case 8:
-                    list.reverseList();
-                    break;
+                case 8 -> list.reverseList();
 
-                case 9:
-                    System.out.println("Program Ended.");
-                    break;
+                case 9 -> System.out.println("Program Ended.");
             }
 
         } while (choice != 9);
