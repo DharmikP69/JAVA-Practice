@@ -18,6 +18,7 @@ public class J0174 {
         merge(arr, low, mid, high);
     }
 
+    @SuppressWarnings("ManualArrayToCollectionCopy")
     static void merge(int[] arr, int low, int mid, int high) {
 
         int[] temp = new int[high - low + 1];
